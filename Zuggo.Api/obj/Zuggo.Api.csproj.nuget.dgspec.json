@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\zuggo\\ZuggoApp\\Zuggo.Api\\Zuggo.Api.csproj": {}
+    "D:\\ZugoCustomApp\\Zuggo.Api\\Zuggo.Api.csproj": {}
   },
   "projects": {
-    "D:\\zuggo\\ZuggoApp\\Zuggo.Api\\Zuggo.Api.csproj": {
+    "D:\\ZugoCustomApp\\Zuggo.Api\\Zuggo.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\zuggo\\ZuggoApp\\Zuggo.Api\\Zuggo.Api.csproj",
+        "projectUniqueName": "D:\\ZugoCustomApp\\Zuggo.Api\\Zuggo.Api.csproj",
         "projectName": "Zuggo.Api",
-        "projectPath": "D:\\zuggo\\ZuggoApp\\Zuggo.Api\\Zuggo.Api.csproj",
+        "projectPath": "D:\\ZugoCustomApp\\Zuggo.Api\\Zuggo.Api.csproj",
         "packagesPath": "C:\\Users\\Zuggo Custom Apps\\.nuget\\packages\\",
-        "outputPath": "D:\\zuggo\\ZuggoApp\\Zuggo.Api\\obj\\",
+        "outputPath": "D:\\ZugoCustomApp\\Zuggo.Api\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

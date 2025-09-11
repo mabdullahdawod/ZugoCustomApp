@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Zuggo.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+762807a5b16b1065efeda05dee9e4666eca06785")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c418099cbba71a434f38bfee468feeb4cceef536")]
 [assembly: System.Reflection.AssemblyProductAttribute("Zuggo.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Zuggo.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

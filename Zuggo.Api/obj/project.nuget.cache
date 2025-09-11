@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "vCuERLSD/uk=",
+  "dgSpecHash": "pEt83g+U2Fw=",
   "success": true,
-  "projectFilePath": "D:\\zuggo\\ZuggoApp\\Zuggo.Api\\Zuggo.Api.csproj",
+  "projectFilePath": "D:\\ZugoCustomApp\\Zuggo.Api\\Zuggo.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Zuggo Custom Apps\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.6\\microsoft.aspnetcore.openapi.9.0.6.nupkg.sha512",
     "C:\\Users\\Zuggo Custom Apps\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
