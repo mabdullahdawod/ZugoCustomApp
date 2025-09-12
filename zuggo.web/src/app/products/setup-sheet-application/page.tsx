@@ -12,8 +12,6 @@ export default function SetupSheetApplicationPage() {
     <IntegrationToolCrib/>
     <CreatingCustomSetup/>
     <Benefit/>
-    
-    
     </>
   );
 }

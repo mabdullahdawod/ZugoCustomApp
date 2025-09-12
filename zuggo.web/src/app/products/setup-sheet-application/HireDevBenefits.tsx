@@ -7,7 +7,7 @@ import Image from "next/image";
 function CenterGraphic() {
   return (
     <div
-      className="relative h-[300px] w-[300px] lg:h-[340px] lg:w-[340px]"
+      className="relative -top-[68px] h-[300px] w-[300px] lg:h-[340px] lg:w-[340px]"
       data-aos="zoom-in"
       data-aos-duration="700"
     >
@@ -15,8 +15,8 @@ function CenterGraphic() {
         src="/Group 48095820.svg"
         alt="Center graphic"
         fill
-        sizes="(max-width:1024px) 300px, 340px"
-        className="object-contain"
+        sizes="(max-width:1024px) 300px, 340px "
+        className="object-contain absolute -top-[68px]"
         priority={false}
       />
     </div>
