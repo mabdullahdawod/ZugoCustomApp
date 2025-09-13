@@ -6,6 +6,7 @@ import "./globals.css";
 import Footer from "./Website/Footer/Footer";
 import Header from "./Website/Header/Header";
 import AOSInitializer from "./AOSInitializer";
+import GtmPageView from "./GtmPageView";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
@@ -54,6 +55,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </noscript>
 
         {/* ✅ Your App Layout */}
+        <GtmPageView />
         <Header />
         <main className="pt-20">{children}</main>
         <Footer />
